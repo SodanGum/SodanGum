@@ -39,6 +39,7 @@
    [pt-fashion](https://github.com/pt-fashion)
    [title-town](https://github.com/title-town)
    [pt-hall-of-media](https://github.com/pt-hall-of-media)
+   [PonyTown-collective](https://github.com/PonyTown-collective)
   
   </details>
 
